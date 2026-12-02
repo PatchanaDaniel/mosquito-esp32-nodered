@@ -25,7 +25,7 @@ DHT dht(DHTPIN, DHTTYPE);
 const char* mqtt_server = "192.168.1.2";
 const int mqtt_port = 8883;
 
-const char* mqtt_topic = "test/iot";
+const char* mqtt_topic = "mqtt/capteur";
 
 // Identifiant unique du client
 String clientId;
